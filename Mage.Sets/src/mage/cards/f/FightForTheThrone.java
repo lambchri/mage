@@ -13,7 +13,6 @@ import mage.constants.CardType;
 import mage.counters.CounterType;
 import mage.target.TargetPermanent;
 import mage.target.common.TargetControlledCreaturePermanent;
-import mage.target.common.TargetOpponentsCreaturePermanent;
 
 import java.util.UUID;
 
